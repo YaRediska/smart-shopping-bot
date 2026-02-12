@@ -1,0 +1,127 @@
+.app {
+  min-height: 100vh;
+}
+
+.app-banner {
+  padding: 8px 12px;
+  margin: -12px -12px 12px -12px;
+  background: var(--tg-theme-secondary-bg-color, #f0f0f0);
+  color: var(--tg-theme-hint-color, #999);
+  font-size: 13px;
+  text-align: center;
+}
+
+.app-nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.app-nav button {
+  flex: 1;
+  padding: 10px 16px;
+  border: 1px solid var(--tg-theme-button-color, #2481cc);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--tg-theme-button-color, #2481cc);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.app-nav button.active {
+  background: var(--tg-theme-button-color, #2481cc);
+  color: var(--tg-theme-button-text-color, #fff);
+}
+
+/* Screens */
+.screen-title {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+.screen-desc {
+  margin: 0 0 16px;
+  color: var(--tg-theme-hint-color, #666);
+  font-size: 14px;
+}
+
+/* MatchingScreen */
+.matching-screen .dish-list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+.dish-item {
+  margin-bottom: 14px;
+}
+.dish-name {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+  font-size: 15px;
+}
+.dish-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--tg-theme-hint-color, #ccc);
+  border-radius: 8px;
+  font-size: 15px;
+  background: var(--tg-theme-bg-color, #fff);
+  color: var(--tg-theme-text-color, #000);
+}
+.btn-primary {
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--tg-theme-button-color, #2481cc);
+  color: var(--tg-theme-button-text-color, #fff);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ShoppingListScreen */
+.shopping-screen .categories {
+  margin-bottom: 20px;
+}
+.category {
+  margin-bottom: 20px;
+}
+.category-name {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--tg-theme-hint-color, #666);
+}
+.item-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.item-row {
+  border-bottom: 1px solid var(--tg-theme-secondary-bg-color, #eee);
+}
+.item-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  cursor: pointer;
+}
+.item-checkbox {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.item-name {
+  flex: 1;
+  font-size: 15px;
+}
+.item-name.checked {
+  text-decoration: line-through;
+  color: var(--tg-theme-hint-color, #999);
+}
+.item-amount {
+  font-size: 14px;
+  color: var(--tg-theme-hint-color, #666);
+}

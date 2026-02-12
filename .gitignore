@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+
+# Backend: секреты и локальная конфигурация
+backend/.env
+backend/*.db
+backend/*.sqlite3
+
+# Node / React
+mini_app/node_modules/
+mini_app/dist/
+mini_app/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE и ОС
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Прочее
+*.log
+.env
+.env.local
+.env.*.local
+
+# Виртуальные среды (Python)
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Зависимости Node.js
+node_modules/
+dist/
+build/
+
+# Секретные файлы
+.env
+*.db
+*.sqlite
+
+# Операционные системы
+.DS_Store
+Thumbs.db

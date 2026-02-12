@@ -1,0 +1,23 @@
+# Bot
+aiogram>=3.0.0
+
+# API
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy[asyncio]>=2.0.0
+asyncpg>=0.28.0
+redis>=5.0.0
+
+# Config
+python-dotenv>=1.0.0
+
+# AI / NLP
+langchain>=0.1.0
+openai>=1.0.0
+
+# Parsing (PDF / OCR)
+pytesseract>=0.3.10
+pdfplumber>=0.10.0
